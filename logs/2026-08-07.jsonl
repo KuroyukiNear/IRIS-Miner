@@ -1,0 +1,23 @@
+{"timestamp": "09:47:13", "level": "INFO", "message": "Loading configuration..."}
+{"timestamp": "09:47:14", "level": "INFO", "message": "Detecting mining hardware..."}
+{"timestamp": "09:47:15", "level": "INFO", "message": "Initialising mining engine..."}
+{"timestamp": "09:47:16", "level": "INFO", "message": "Connecting to pool..."}
+{"timestamp": "09:47:18", "level": "SUCCESS", "message": "Pool connection established."}
+{"timestamp": "09:47:18", "level": "SUCCESS", "message": "Worker authorised."}
+{"timestamp": "09:47:18", "level": "SUCCESS", "message": "Job #1 received."}
+{"timestamp": "09:47:18", "level": "SUCCESS", "message": "Mining started."}
+{"timestamp": "09:47:19", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:47:26", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:47:31", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:47:37", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:47:42", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:47:50", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:47:51", "level": "INFO", "message": "Pool latency: 44 ms"}
+{"timestamp": "09:47:55", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:48:03", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:48:10", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:48:13", "level": "INFO", "message": "Pool latency: 54 ms"}
+{"timestamp": "09:48:16", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:48:24", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:48:31", "level": "SUCCESS", "message": "Share accepted."}
+{"timestamp": "09:48:32", "level": "WARNING", "message": "Miner stopped."}
