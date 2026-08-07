@@ -2,6 +2,7 @@ from pathlib import Path
 import random
 import time
 import json
+import sys
 
 from events import process_events
 from logger import log
@@ -43,12 +44,16 @@ class FakeMiner:
         self.next_difficulty = time.time() + random.uniform(180, 300)
 
         # Lifetime stats
-        self.stats_file = (
-            Path(__file__).parent / "data" / "stats.json")
+        if getattr(sys, "frozen", False):
+            base_dir = Path(sys.executable).parent
+        else:
+            base_dir = Path(__file__).parent
 
-        self.stats_file.parent.mkdir(
-            exist_ok=True
-        )
+        self.stats_file = base_dir / "data" / "stats.json"
+
+        self.stats_file.parent.mkdir(parents=True, exist_ok=True)
+
+        self.stats_file.parent.mkdir(exist_ok=True)
 
         self.load_stats()
 
